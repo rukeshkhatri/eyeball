@@ -1,0 +1,22 @@
+en:
+  activerecord:
+    attributes:
+      book:
+        title: Title
+        price: Price
+  books:
+    create:
+      saved: The book was saved.
+    index:
+      title: All books
+    form:
+      save: Save
+  reviews:
+    kinds:
+      good: Good
+      bad: Bad
+  shared:
+    empty: Nothing here.
+    stock:
+      one: One left
+      other: "%{count} left"

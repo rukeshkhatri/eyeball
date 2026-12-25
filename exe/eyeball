@@ -1,0 +1,10 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Runs `bin/rails eyeball` in an app that doesn't have this gem in its Gemfile, by adding the gem to Ruby's load path.
+abort "eyeball: there is no bin/rails here, this only works in the folder of a Rails app" unless File.exist?("bin/rails")
+
+gem "prism"
+folders = [File.expand_path("../lib", __dir__), *Gem.loaded_specs["prism"].full_require_paths]
+ENV["RUBYLIB"] = [*folders, ENV.fetch("RUBYLIB", nil)].compact.join(File::PATH_SEPARATOR)
+exec "bin/rails", "eyeball", *ARGV

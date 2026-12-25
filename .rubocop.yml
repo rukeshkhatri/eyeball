@@ -1,0 +1,72 @@
+plugins:
+  - rubocop-minitest
+  - rubocop-performance
+
+AllCops:
+  NewCops: enable
+  SuggestExtensions: false
+  TargetRubyVersion: 3.2
+  Exclude:
+    - test/bookshop/**/*
+    - vendor/**/*
+
+# Code in single quotes, to be read by Eyeball::Code
+Lint/InterpolationCheck:
+  Exclude:
+    - test/code_test.rb
+
+Layout/LineLength:
+  Max: 160
+  Exclude:
+    - test/**/*
+
+Metrics:
+  Exclude:
+    - test/**/*
+
+Metrics/AbcSize:
+  Max: 35
+
+Metrics/ClassLength:
+  Max: 200
+
+Metrics/CyclomaticComplexity:
+  Max: 15
+
+Metrics/MethodLength:
+  Max: 20
+
+Metrics/ParameterLists:
+  CountKeywordArgs: false
+
+Metrics/PerceivedComplexity:
+  Max: 15
+
+Minitest/MultipleAssertions:
+  Enabled: false
+
+# Rails chose this name
+Naming/PredicateMethod:
+  AllowedMethods: [raise_on_missing_callback_actions]
+
+Style/Documentation:
+  Enabled: false
+
+Style/FormatStringToken:
+  Exclude:
+    - test/**/*
+
+Style/OneClassPerFile:
+  Enabled: false
+
+Style/ParallelAssignment:
+  Enabled: false
+
+Style/PerlBackrefs:
+  Enabled: false
+
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+
+Style/StringLiteralsInInterpolation:
+  EnforcedStyle: double_quotes

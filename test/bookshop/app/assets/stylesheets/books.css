@@ -1,0 +1,19 @@
+:root {
+  --red: #c00;
+}
+
+.book {
+  color: black;
+
+  &:hover {
+    color: var(--red);
+  }
+}
+
+.book .price {
+  font-weight: bold;
+}
+
+.menu.open {
+  display: block;
+}

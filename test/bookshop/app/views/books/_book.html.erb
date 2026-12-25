@@ -1,0 +1,8 @@
+<div class="book" data-controller="toggle">
+  <%= link_to book.title, book %>
+  <%= stock_label(book) %>
+  <%= render PriceComponent.new(book) %>
+  <% if book.cheap? %>
+    <b>Cheap!</b>
+  <% end %>
+</div>
