@@ -8,8 +8,9 @@ bundle exec rake
 That runs the tests and RuboCop. To test with another version of Rails:
 
 ```
-RAILS="~> 7.1.0" SQLITE="~> 1.7" bundle update rails sqlite3
-RAILS="~> 7.1.0" SQLITE="~> 1.7" bundle exec rake test
+export RAILS="~> 7.1.0" SQLITE="~> 1.7" JSON="~> 2.0"
+bundle update rails sqlite3 json
+bundle exec rake test
 ```
 
 To try your version in an app of yours, without changing that app:
